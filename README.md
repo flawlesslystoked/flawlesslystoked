@@ -1,4 +1,4 @@
-Here are a couple of my recent projects to look at:
+Here is a short portfolio of my recent projects to look at:
 1.
 2.
 3.
